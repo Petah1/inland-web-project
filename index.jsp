@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kaduna Dry Port - Premier Logistics Services</title>
+    <title>Kaduna Dry Port - Premiers Logistics Services</title>
     <style>
         * {
             margin: 0;
